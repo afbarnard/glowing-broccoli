@@ -1,0 +1,9 @@
+  File: lc/000004.py
+  Size: 3268      	Blocks: 8          IO Block: 4096   regular file
+Device: 0,44	Inode: 11724424    Links: 1
+Access: (0644/-rw-r--r--)  Uid: ( 1000/ barnard)   Gid: ( 1000/ barnard)
+Context: unconfined_u:object_r:user_home_t:s0
+Access: 2026-09-14 14:15:22.252924174 -0500
+Modify: 2026-09-14 18:08:36.103288765 -0500
+Change: 2026-09-14 18:08:36.103288765 -0500
+ Birth: 2026-09-14 14:15:22.252924174 -0500
